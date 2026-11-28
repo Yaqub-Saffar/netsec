@@ -48,8 +48,8 @@ final/
 | 角色 | 负责 | 可写目录 | 不可写 |
 |---|---|---|---|
 | **一作（20241422）** | 课题、特征定义、规则与模型、评估方法、主答 | `scripts/`、`docs/` | — |
-| **二作** | 样本工程：4 个自研配置、装 Atomic、跑样本、管快照 | `samples/`、`data/raw/` | `scripts/detect_*` |
-| **三作** | 数据工程：会话化、特征表清洗、指标计算、图表 | `scripts/features_*`、`results/`、`docs/figs/` | `scripts/detect_*` |
+| **二作（小家家）** | 样本工程：4 个自研配置、装 Atomic、跑样本、管快照 | `samples/`、`data/raw/` | `scripts/detect_*` |
+| **三作（小欣欣）** | 数据工程：会话化、特征表清洗、指标计算、图表 | `scripts/features_*`、`results/`、`docs/figs/` | `scripts/detect_*` |
 
 **冲突时以 `STATUS.md` 的"当前负责人"为准。**
 
