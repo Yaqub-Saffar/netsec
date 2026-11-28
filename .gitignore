@@ -1,0 +1,16 @@
+# 大文件与中间产物
+data/raw/
+data/derived/*.csv
+*.csv.bak
+*.tmp
+*.log
+__pycache__/
+*.pyc
+
+# 文档临时文件
+~$*
+*.docx.bak
+
+# 本地环境
+.env
+.venv/
