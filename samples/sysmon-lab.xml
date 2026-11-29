@@ -1,0 +1,11 @@
+<Sysmon schemaversion="4.90">
+  <!-- 20241422 穆弈涵 · 实验用最小配置：只记录进程创建、网络连接、DNS 查询 -->
+  <HashAlgorithms>sha256</HashAlgorithms>
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="exclude"/>
+      <NetworkConnect onmatch="exclude"/>
+      <DnsQuery onmatch="exclude"/>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>
