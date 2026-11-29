@@ -14,3 +14,4 @@ __pycache__/
 # 本地环境
 .env
 .venv/
+docs/*.docx
