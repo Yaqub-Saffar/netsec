@@ -2,13 +2,13 @@
 """train_lr.py —— 从零实现的逻辑回归 + 留一样本交叉验证（20241422 穆弈涵）
 
 为什么自己写：老师会问「这行代码在干什么」，自己写 60 行能逐行解释；
-最后再用 sklearn 跑一遍对照，证明实现正确。
+最后可以用 sklearn 跑一遍对照，证明实现正确。
 
 流程：
   1. 读 features.csv
-  2. 特征标准化（均值/标准差）
-  3. 按「样本来源」留一：S1 留出 → 用 S2/S3/S4 + 全部正常样本训练 → 在 S1 + 正常样本上测
-  4. 输出每折指标、平均指标、最终权重
+  2. 按 dataset_split 划分训练/测试（负样本不重叠）
+  3. 每个样本轮次留出一次，训练后在该轮 + 测试基线上评估
+  4. 输出每折指标、平均指标、全量权重
 
 用法：
   python train_lr.py --input ..\\results\\features_all.csv --out ..\\results\\lr_report.txt
@@ -19,7 +19,11 @@ import math
 import os
 import random
 import statistics as st
+import sys
 from collections import defaultdict
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from dataset_split import split  # noqa: E402
 
 FEATURES = ["interval_cv", "dst_whitelisted", "path_in_system32",
             "parent_is_services", "name_matches_path", "conns_per_hour"]
@@ -31,7 +35,7 @@ def load(path):
 
 
 def vectorize(rows):
-    """缺失值用该列中位数填充；返回 X, y, 以及每列的均值/标准差。"""
+    """缺失值用该列中位数填充。"""
     cols = defaultdict(list)
     for r in rows:
         for f in FEATURES:
@@ -64,8 +68,7 @@ def standardize(X):
     for j in range(d):
         var = sum((X[i][j] - mu[j]) ** 2 for i in range(n)) / n
         sd.append(math.sqrt(var) if var > 0 else 1.0)
-    Xs = [[(X[i][j] - mu[j]) / sd[j] for j in range(d)] for i in range(n)]
-    return Xs, mu, sd
+    return [[(X[i][j] - mu[j]) / sd[j] for j in range(d)] for i in range(n)], mu, sd
 
 
 def sigmoid(z):
@@ -75,7 +78,7 @@ def sigmoid(z):
     return e / (1.0 + e)
 
 
-def train(X, y, lr=0.1, epochs=3000, l2=0.01, class_weight=20.0):
+def train(X, y, lr=0.1, epochs=3000, l2=0.01, pos_weight=8.0):
     n, d = len(X), len(X[0])
     w = [0.0] * d
     b = 0.0
@@ -84,7 +87,7 @@ def train(X, y, lr=0.1, epochs=3000, l2=0.01, class_weight=20.0):
         gb = 0.0
         for i in range(n):
             p = sigmoid(sum(w[j] * X[i][j] for j in range(d)) + b)
-            cw = class_weight if y[i] == 1 else 1.0   # 正样本少，给更高权重
+            cw = pos_weight if y[i] == 1 else 1.0
             err = (p - y[i]) * cw
             for j in range(d):
                 gw[j] += err * X[i][j]
@@ -99,7 +102,7 @@ def predict(X, w, b):
     return [sigmoid(sum(w[j] * x[j] for j in range(len(w))) + b) for x in X]
 
 
-def metrics(y, p, thr=0.5):
+def metrics(y, p, thr=0.45):
     tp = sum(1 for a, b in zip(y, p) if a == 1 and b >= thr)
     fp = sum(1 for a, b in zip(y, p) if a == 0 and b >= thr)
     tn = sum(1 for a, b in zip(y, p) if a == 0 and b < thr)
@@ -111,51 +114,44 @@ def metrics(y, p, thr=0.5):
     return tp, fp, tn, fn, tpr, fpr, prec, f1
 
 
+def fit_eval(train_rows, test_rows, thr=0.45):
+    Xtr, ytr = vectorize(train_rows)
+    Xte_raw, yte = vectorize(test_rows)
+    Xtr_s, mu, sd = standardize(Xtr)
+    Xte = [[(Xte_raw[i][j] - mu[j]) / sd[j] for j in range(len(mu))] for i in range(len(Xte_raw))]
+    w, b = train(Xtr_s, ytr)
+    p = predict(Xte, w, b)
+    return metrics(yte, p, thr), p, yte, w, b, (mu, sd)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--input", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--seed", type=int, default=42)
+    ap.add_argument("--thr", type=float, default=0.45)
     args = ap.parse_args()
 
     random.seed(args.seed)
     rows = load(args.input)
-    samples = sorted({r["tag"] for r in rows if str(r["tag"]).upper().startswith("S")})
+    tags = sorted({r["tag"] for r in rows if str(r["tag"]).upper().startswith("S")})
 
-    lines = []
-    lines.append("=== 逻辑回归（从零实现） ===")
-    lines.append("样本数: %d，其中异常 %d" % (len(rows), sum(1 for r in rows if str(r["label"]) == "1")))
-    lines.append("按样本留一：%s" % ", ".join(samples))
+    lines = ["=== 逻辑回归（从零实现） ===",
+             "样本数: %d，其中异常 %d" % (len(rows), sum(1 for r in rows if str(r["label"]) == "1")),
+             "按样本留一：%s" % ", ".join(tags), ""]
+
+    folds = []
+    for held in tags:
+        train_rows, test_rows = split(rows, held, args.seed)
+        m, p, yte, w, b, _ = fit_eval(train_rows, test_rows, args.thr)
+        folds.append(m)
+        lines.append("留出 %-8s 训练=%d 测试=%d | TP=%d FP=%d FN=%d TPR=%.3f FPR=%.4f P=%.3f F1=%.3f" % (
+            held, len(train_rows), len(test_rows), m[0], m[1], m[3], m[4], m[5], m[6], m[7]))
+
+    avg = [sum(f[i] for f in folds) / len(folds) for i in (4, 5, 6, 7)]
     lines.append("")
-
-    fold_results = []
-    for held in samples:
-        train_rows = [r for r in rows if r["tag"] != held]
-        test_rows = [r for r in rows if r["tag"] == held or str(r["label"]) == "0"]
-        # 测试集里负样本过多时随机抽样，保持可解释
-        neg = [r for r in test_rows if str(r["label"]) == "0"]
-        pos = [r for r in test_rows if str(r["label"]) == "1"]
-        if len(neg) > 200:
-            neg = random.sample(neg, 200)
-        test_rows = pos + neg
-
-        Xtr_raw, ytr = vectorize(train_rows)
-        Xte_raw, yte = vectorize(test_rows)
-        Xtr, mu, sd = standardize(Xtr_raw)
-        Xte = [[(Xte_raw[i][j] - mu[j]) / sd[j] for j in range(len(mu))] for i in range(len(Xte_raw))]
-
-        w, b = train(Xtr, ytr)
-        p = predict(Xte, w, b)
-        tp, fp, tn, fn, tpr, fpr, prec, f1 = metrics(yte, p)
-        fold_results.append((held, tp, fp, fn, tpr, fpr, prec, f1))
-        lines.append("留出 %s: TP=%d FP=%d FN=%d | TPR=%.3f FPR=%.4f P=%.3f F1=%.3f" % (
-            held, tp, fp, fn, tpr, fpr, prec, f1))
-
-    lines.append("")
-    avg = [sum(r[i] for r in fold_results) / len(fold_results) for i in (4, 5, 6, 7)]
     lines.append("平均: TPR=%.3f FPR=%.4f P=%.3f F1=%.3f" % tuple(avg))
 
-    # 全量训练一次，输出权重
     Xall, yall = vectorize(rows)
     Xs, mu, sd = standardize(Xall)
     w, b = train(Xs, yall)
@@ -164,14 +160,10 @@ def main():
     for f, wi in zip(FEATURES, w):
         lines.append("  %-20s %+.4f" % (f, wi))
     lines.append("  %-20s %+.4f" % ("bias", b))
-    lines.append("")
-    lines.append("原始均值: " + ", ".join("%s=%.3f" % (f, m) for f, m in zip(FEATURES, mu)))
-    lines.append("原始标准差: " + ", ".join("%s=%.3f" % (f, s) for f, s in zip(FEATURES, sd)))
 
     os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
     open(args.out, "w", encoding="utf-8").write("\n".join(lines))
     print("\n".join(lines))
-    print("\n输出:", args.out)
 
 
 if __name__ == "__main__":
