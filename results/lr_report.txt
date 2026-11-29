@@ -1,0 +1,22 @@
+=== 逻辑回归（从零实现） ===
+样本数: 510，其中异常 5
+按样本留一：S1-r02, S2-r02, S3-r06, S4-r02
+
+留出 S1-r02: TP=1 FP=5 FN=0 | TPR=1.000 FPR=0.0250 P=0.167 F1=0.286
+留出 S2-r02: TP=1 FP=3 FN=0 | TPR=1.000 FPR=0.0150 P=0.250 F1=0.400
+留出 S3-r06: TP=1 FP=5 FN=1 | TPR=0.500 FPR=0.0250 P=0.167 F1=0.250
+留出 S4-r02: TP=0 FP=1 FN=1 | TPR=0.000 FPR=0.0050 P=0.000 F1=0.000
+
+平均: TPR=0.625 FPR=0.0175 P=0.146 F1=0.234
+
+=== 全量训练后的权重（标准化空间） ===
+  interval_cv          -1.7128
+  dst_whitelisted      +0.2293
+  path_in_system32     -0.0883
+  parent_is_services   -0.7243
+  name_matches_path    -0.1848
+  conns_per_hour       -0.6807
+  bias                 -3.4886
+
+原始均值: interval_cv=0.388, dst_whitelisted=0.876, path_in_system32=0.008, parent_is_services=0.255, name_matches_path=0.998, conns_per_hour=63.674
+原始标准差: interval_cv=0.124, dst_whitelisted=0.329, path_in_system32=0.088, parent_is_services=0.436, name_matches_path=0.044, conns_per_hour=59.863
