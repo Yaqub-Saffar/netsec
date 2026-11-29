@@ -1,0 +1,5 @@
+﻿sample,target,instances,first,last,mean_interval_s,sd_interval_s,interval_cv,duration_s,conns_per_hour,dst_whitelisted,processes,states
+S1,192.168.72.129:443,6,10:45:21,10:50:30,61.85,1.05,0.0169,309.2,69.8,1,?;python,CLOSE_WAIT;TIME_WAIT
+S2,192.168.72.129:443,5,10:53:06,11:02:23,139.28,30.94,0.2221,557.1,32.3,1,python,CLOSE_WAIT
+S3,192.168.72.129:443,5,11:05:13,11:10:21,76.93,27.16,0.353,307.7,58.5,1,svchost,CLOSE_WAIT
+S4,192.168.72.129:4444,5,11:10:26,11:15:34,76.84,26.97,0.351,307.4,58.6,0,python,CLOSE_WAIT

@@ -1,0 +1,7 @@
+﻿sample,run,target,instances,first,last,mean_interval_s,sd_interval_s,interval_cv,duration_s,conns_per_hour,dst_whitelisted,processes,states,missed
+S1,r02,192.168.72.129:443,6,11:16:17,11:21:32,63.05,0.53,0.0084,315.2,68.5,1,python,CLOSE_WAIT,0
+S2,r02,192.168.72.129:443,6,11:21:39,11:32:35,131.17,13.93,0.1062,655.8,32.9,1,python,CLOSE_WAIT,0
+S3,r02,192.168.72.129:443,5,11:33:43,11:37:57,63.43,0.88,0.0138,253.7,70.9,1,svchost,CLOSE_WAIT,1
+S4,r02,192.168.72.129:4444,6,11:38:04,11:43:19,63.02,0.44,0.007,315.1,68.6,0,python,CLOSE_WAIT,0
+S3,r03,192.168.72.129:443,5,11:44:59,11:49:11,63.02,0.32,0.0051,252.1,71.4,1,svchost,CLOSE_WAIT,1
+S3,r04,192.168.72.129:443,6,11:49:48,11:55:18,65.97,0.41,0.0063,329.9,65.5,1,svchost,CLOSE_WAIT,0
