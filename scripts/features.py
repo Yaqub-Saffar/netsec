@@ -88,7 +88,7 @@ def compute(sessions, instances, label_override, pos_target, pos_port):
         if label_override is not None:
             label = label_override
         else:
-            label = 1 if (is_attack and str(s["tag"]).upper().startswith("S")) else 0
+            label = 1 if (is_attack and str(s["tag"]) != "baseline") else 0
 
         rows.append({
             "session_id": s["session_id"],

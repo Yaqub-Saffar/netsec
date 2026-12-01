@@ -73,7 +73,8 @@ def build_instances(rows):
     instances = []
     for key, lst in groups.items():
         lst.sort(key=lambda x: x["Time"])
-        known = next((x for x in lst if x["Pid"] not in ("0", "", None)), None)
+        known = (next((x for x in lst if x["Pid"] not in ("0", "", None) and x.get("Process") not in ("?", "")), None)
+                 or next((x for x in lst if x["Pid"] not in ("0", "", None)), None))
         withpath = next((x for x in lst if x.get("Path")), None)
         instances.append({
             "inst_id": "-".join([key[1], key[2], key[3], key[4]]),

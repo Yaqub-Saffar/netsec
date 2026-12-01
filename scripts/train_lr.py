@@ -23,7 +23,7 @@ import sys
 from collections import defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from dataset_split import split  # noqa: E402
+from dataset_split import groups, split  # noqa: E402
 
 FEATURES = ["interval_cv", "dst_whitelisted", "path_in_system32",
             "parent_is_services", "name_matches_path", "conns_per_hour"]
@@ -134,7 +134,7 @@ def main():
 
     random.seed(args.seed)
     rows = load(args.input)
-    tags = sorted({r["tag"] for r in rows if str(r["tag"]).upper().startswith("S")})
+    tags = groups(rows)
 
     lines = ["=== 逻辑回归（从零实现） ===",
              "样本数: %d，其中异常 %d" % (len(rows), sum(1 for r in rows if str(r["label"]) == "1")),

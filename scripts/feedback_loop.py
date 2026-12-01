@@ -15,7 +15,7 @@ import random
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from dataset_split import split  # noqa: E402
+from dataset_split import groups, split  # noqa: E402
 from train_lr import fit_eval, load  # noqa: E402
 
 
@@ -30,7 +30,7 @@ def main():
     random.seed(args.seed)
 
     rows = load(args.input)
-    tags = sorted({r["tag"] for r in rows if str(r["tag"]).upper().startswith("S")})
+    tags = groups(rows)
 
     lines = ["=== 误报回流重训（留一样本，负样本不重叠） ===", ""]
     before, after = [], []

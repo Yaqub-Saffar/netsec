@@ -1,0 +1,30 @@
+﻿session_id,process,remote_addr,remote_port,n_instances,t_start,t_end,duration_s,path,parent_name,tag,source
+DeepSeek Harness|123.125.246.121:443|20261201144425,DeepSeek Harness,123.125.246.121,443,1,2026-12-01 14:44:25,2026-12-01 14:45:54,89.5,D:\DSH\DeepSeek Harness.exe,DeepSeek Harness,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+?|40.126.35.84:443|20261201144425,?,40.126.35.84,443,1,2026-12-01 14:44:25,2026-12-01 14:44:53,28.0,,,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+?|123.125.246.121:443|20261201144425,?,123.125.246.121,443,1,2026-12-01 14:44:25,2026-12-01 14:44:38,13.2,,,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+NVIDIA Overlay|172.217.117.4:443|20261201144425,NVIDIA Overlay,172.217.117.4,443,2,2026-12-01 14:44:25,2026-12-01 14:44:27,2.5,C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\NVIDIA Overlay.exe,NVIDIA Overlay,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+?|119.188.175.46:443|20261201144425,?,119.188.175.46,443,1,2026-12-01 14:44:25,2026-12-01 14:44:51,25.9,,,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+DeepSeek Harness|119.188.175.46:443|20261201144425,DeepSeek Harness,119.188.175.46,443,2,2026-12-01 14:44:25,2026-12-01 14:45:37,72.5,D:\DSH\DeepSeek Harness.exe,DeepSeek Harness,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+svchost|4.145.79.81:443|20261201144425,svchost,4.145.79.81,443,1,2026-12-01 14:44:25,2026-12-01 14:45:54,89.5,,services,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+wpscloudsvr|39.91.189.101:443|20261201144425,wpscloudsvr,39.91.189.101,443,2,2026-12-01 14:44:25,2026-12-01 14:45:54,89.5,D:\WPS\WPS Office\12.1.0.30310\office6\wpscloudsvr.exe,,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+wps|39.91.189.101:443|20261201144425,wps,39.91.189.101,443,2,2026-12-01 14:44:25,2026-12-01 14:45:54,89.5,D:\WPS\WPS Office\12.1.0.30310\office6\wps.exe,wpscloudsvr,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+RvControlSvc|198.244.203.247:17301|20261201144425,RvControlSvc,198.244.203.247,17301,1,2026-12-01 14:44:25,2026-12-01 14:45:54,89.5,,services,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+StartMenuExperienceHost|52.110.15.80:443|20261201144425,StartMenuExperienceHost,52.110.15.80,443,1,2026-12-01 14:44:25,2026-12-01 14:45:54,89.5,C:\WINDOWS\SystemApps\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\StartMenuExperienceHost.exe,svchost,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+StartMenuExperienceHost|52.110.15.86:443|20261201144425,StartMenuExperienceHost,52.110.15.86,443,1,2026-12-01 14:44:25,2026-12-01 14:45:54,89.5,C:\WINDOWS\SystemApps\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\StartMenuExperienceHost.exe,svchost,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+LenovoInternetSoftwareFramework|103.212.12.43:3000|20261201144425,LenovoInternetSoftwareFramework,103.212.12.43,3000,1,2026-12-01 14:44:25,2026-12-01 14:45:54,89.5,,LISFService,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+nvcontainer|2.19.96.208:443|20261201144425,nvcontainer,2.19.96.208,443,1,2026-12-01 14:44:25,2026-12-01 14:45:54,89.5,C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe,nvcontainer,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+svchost|*:*|20261201144425,svchost,*,*,24,2026-12-01 14:44:25,2026-12-01 14:45:54,89.5,,services,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+NVIDIA Overlay|*:*|20261201144425,NVIDIA Overlay,*,*,3,2026-12-01 14:44:25,2026-12-01 14:45:54,89.5,C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\NVIDIA Overlay.exe,nvcontainer,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+System|*:*|20261201144425,System,*,*,8,2026-12-01 14:44:25,2026-12-01 14:45:54,89.5,,System Idle Process,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+RvControlSvc|*:*|20261201144425,RvControlSvc,*,*,1,2026-12-01 14:44:25,2026-12-01 14:45:54,89.5,,services,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+nvcontainer|*:*|20261201144425,nvcontainer,*,*,2,2026-12-01 14:44:25,2026-12-01 14:45:54,89.5,C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe,nvcontainer,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+NVIDIA Overlay|172.217.116.4:443|20261201144430,NVIDIA Overlay,172.217.116.4,443,2,2026-12-01 14:44:30,2026-12-01 14:44:49,19.2,C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\NVIDIA Overlay.exe,NVIDIA Overlay,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+svchost|192.168.72.129:8080|20261201144430,svchost,192.168.72.129,8080,2,2026-12-01 14:44:30,2026-12-01 14:44:51,21.3,,services,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+?|121.199.251.28:80|20261201144436,?,121.199.251.28,80,3,2026-12-01 14:44:36,2026-12-01 14:45:08,31.8,,,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+?|125.39.59.226:80|20261201144436,?,125.39.59.226,80,2,2026-12-01 14:44:36,2026-12-01 14:45:06,29.7,,,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+MpDefenderCoreService|52.123.129.14:443|20261201144436,MpDefenderCoreService,52.123.129.14,443,2,2026-12-01 14:44:36,2026-12-01 14:45:54,78.6,,services,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+BugReport|82.156.139.90:443|20261201144442,BugReport,82.156.139.90,443,1,2026-12-01 14:44:42,2026-12-01 14:45:54,72.1,,,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+NVIDIA Overlay|172.217.114.4:443|20261201144451,NVIDIA Overlay,172.217.114.4,443,2,2026-12-01 14:44:51,2026-12-01 14:45:10,19.1,C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\NVIDIA Overlay.exe,NVIDIA Overlay,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+?|42.236.90.185:80|20261201144508,?,42.236.90.185,80,2,2026-12-01 14:45:08,2026-12-01 14:45:35,27.6,,,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+NVIDIA Overlay|172.217.115.4:443|20261201144512,NVIDIA Overlay,172.217.115.4,443,2,2026-12-01 14:45:12,2026-12-01 14:45:31,19.1,C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\NVIDIA Overlay.exe,NVIDIA Overlay,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+?|125.36.181.175:8081|20261201144548,?,125.36.181.175,8081,2,2026-12-01 14:45:48,2026-12-01 14:45:54,6.4,,,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
