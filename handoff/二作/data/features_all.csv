@@ -1,0 +1,277 @@
+﻿session_id,label,interval_cv,dst_whitelisted,path_in_system32,parent_is_services,name_matches_path,conns_per_hour,path_known,parent_known,n_instances,duration_s,process,remote_port,tag,source
+wps|39.91.187.97:443|20261129133709,0,,1,0,0,1,10.4,1,1,2,694.5,wps,443,baseline,baseline
+wpscloudsvr|101.126.77.65:443|20261129133709,0,,1,0,0,1,1.5,1,0,1,2450.1,wpscloudsvr,443,baseline,baseline
+DeepSeek Harness|123.125.246.121:443|20261129133709,0,0.5047,1,0,0,1,31.2,1,1,4,461.2,DeepSeek Harness,443,baseline,baseline
+wpscloudsvr|120.92.122.113:443|20261129133709,0,,1,0,0,1,1.3,1,0,1,2851.7,wpscloudsvr,443,baseline,baseline
+RvControlSvc|46.225.70.48:443|20261129133709,0,,1,0,1,1,0.5,0,1,1,7199.6,RvControlSvc,443,baseline,baseline
+steam|103.28.54.101:27023|20261129133709,0,,0,0,0,1,0.5,1,1,1,7199.6,steam,27023,baseline,baseline
+LenovoInternetSoftwareFramework|103.212.12.47:3000|20261129133709,0,,0,0,0,1,0.5,0,1,1,7199.6,LenovoInternetSoftwareFramework,3000,baseline,baseline
+wpscloudsvr|123.249.42.199:11111|20261129133709,0,,0,0,0,1,0.5,1,0,1,7199.6,wpscloudsvr,11111,baseline,baseline
+svchost|4.145.79.81:443|20261129133709,0,,1,0,1,1,0.5,0,1,1,7199.6,svchost,443,baseline,baseline
+DeepSeek Harness|60.28.220.199:443|20261129133709,0,,1,0,0,1,120.0,1,1,2,46.7,DeepSeek Harness,443,baseline,baseline
+OfficeClickToRun|74.144.159.205:443|20261129133709,0,,1,0,1,1,28.1,0,1,1,128.1,OfficeClickToRun,443,baseline,baseline
+NVIDIA Overlay|172.217.119.4:443|20261129133709,0,0.1282,1,0,0,1,45.6,1,1,8,631.8,NVIDIA Overlay,443,baseline,baseline
+svchost|*:*|20261129133709,0,0.9201,0,0,1,1,116.7,0,1,34,1049.2,svchost,*,baseline,baseline
+Steam++.Accelerator|*:*|20261129133709,0,,0,0,0,1,1.0,0,1,2,7199.6,Steam++.Accelerator,*,baseline,baseline
+NVIDIA Overlay|*:*|20261129133709,0,0.1027,0,0,0,1,123.4,1,1,243,7090.7,NVIDIA Overlay,*,baseline,baseline
+steam|*:*|20261129133709,0,,0,0,0,1,2.0,1,1,4,7199.6,steam,*,baseline,baseline
+System|*:*|20261129133709,0,,0,0,0,1,4.0,0,1,8,7199.6,System,*,baseline,baseline
+RvControlSvc|*:*|20261129133709,0,,0,0,1,1,0.5,0,1,1,7199.6,RvControlSvc,*,baseline,baseline
+nvcontainer|*:*|20261129133709,0,,0,0,0,1,1.5,1,1,3,7199.6,nvcontainer,*,baseline,baseline
+Steam++.Accelerator|20.207.73.82:443|20261129133714,0,,1,0,0,1,57.1,0,1,1,63.1,Steam++.Accelerator,443,baseline,baseline
+svchost|98.70.192.224:443|20261129133730,0,,1,1,1,1,29.7,1,1,1,121.3,svchost,443,baseline,baseline
+NVIDIA Overlay|172.217.114.4:443|20261129133730,0,0.4909,1,0,0,1,36.5,1,1,28,2759.2,NVIDIA Overlay,443,baseline,baseline
+taskhostw|4.190.239.248:443|20261129133732,0,,1,0,0,1,26.4,0,1,1,136.5,taskhostw,443,baseline,baseline
+svchost|20.190.144.165:443|20261129133732,0,,1,0,1,1,26.4,0,1,1,136.5,svchost,443,baseline,baseline
+taskhostw|98.70.192.224:443|20261129133734,0,,1,0,0,1,26.8,0,1,1,134.2,taskhostw,443,baseline,baseline
+NVIDIA Overlay|172.217.115.4:443|20261129133752,0,0.3556,1,0,0,1,36.8,1,1,38,3716.5,NVIDIA Overlay,443,baseline,baseline
+svchost|120.133.65.238:443|20261129133813,0,,1,0,1,1,60.0,0,1,1,58.0,svchost,443,baseline,baseline
+LenovoPcManagerService|120.133.65.238:443|20261129133841,0,,1,0,1,1,60.0,0,1,1,58.8,LenovoPcManagerService,443,baseline,baseline
+steamwebhelper|*:*|20261129133850,0,0.1014,0,0,0,1,123.6,1,1,240,6990.4,steamwebhelper,*,baseline,baseline
+svchost|4.150.223.114:443|20261129133913,0,,1,0,1,1,60.0,0,1,1,28.7,svchost,443,baseline,baseline
+DeepSeek Harness|119.188.175.46:443|20261129133917,0,0.3486,1,0,0,1,50.3,1,1,8,572.8,DeepSeek Harness,443,baseline,baseline
+MpDefenderCoreService|52.123.226.131:443|20261129133929,0,0.6138,1,0,1,1,21.2,0,1,3,509.6,MpDefenderCoreService,443,baseline,baseline
+LISFService|120.133.65.238:443|20261129133949,0,,1,0,1,1,60.0,0,1,1,58.3,LISFService,443,baseline,baseline
+NVIDIA Overlay|172.217.118.4:443|20261129134025,0,0.3248,1,0,0,1,41.9,1,1,10,859.7,NVIDIA Overlay,443,baseline,baseline
+OfficeC2RClient|4.150.223.104:443|20261129134036,0,,1,0,0,1,60.0,0,1,1,0.0,OfficeC2RClient,443,baseline,baseline
+svchost|20.52.64.206:443|20261129134038,0,,1,0,1,1,60.0,0,1,1,0.0,svchost,443,baseline,baseline
+LenovoPcManagerService|60.9.3.154:443|20261129134102,0,,1,0,1,1,26.5,0,1,1,135.8,LenovoPcManagerService,443,baseline,baseline
+NVIDIA Overlay|172.217.113.4:443|20261129134108,0,0.8885,1,0,0,1,45.3,1,1,10,795.0,NVIDIA Overlay,443,baseline,baseline
+NVIDIA Overlay|172.217.112.4:443|20261129134130,0,0.2745,1,0,0,1,41.9,1,1,14,1203.2,NVIDIA Overlay,443,baseline,baseline
+NVIDIA Overlay|172.217.117.4:443|20261129134211,0,0.3504,1,0,0,1,52.4,1,1,8,549.2,NVIDIA Overlay,443,baseline,baseline
+NVIDIA Overlay|172.217.116.4:443|20261129134233,0,1.0464,1,0,0,1,75.4,1,1,6,286.4,NVIDIA Overlay,443,baseline,baseline
+wps|202.108.153.100:443|20261129134307,0,,1,0,0,1,57.7,1,1,1,62.4,wps,443,baseline,baseline
+LISFService|120.133.65.238:443|20261129134450,0,,1,0,1,1,60.0,0,1,1,58.3,LISFService,443,baseline,baseline
+EMDriverAssist|120.133.65.238:443|20261129134617,0,,1,0,0,1,55.8,0,0,1,64.5,EMDriverAssist,443,baseline,baseline
+DeepSeek Harness|116.205.40.114:443|20261129134754,0,,1,0,0,1,60.0,1,1,1,30.1,DeepSeek Harness,443,baseline,baseline
+wps|211.154.235.129:443|20261129134824,0,,1,0,0,1,1.1,1,1,2,6524.7,wps,443,baseline,baseline
+svchost|23.11.38.161:80|20261129134829,0,,1,0,1,1,39.8,0,1,1,90.4,svchost,80,baseline,baseline
+svchost|115.56.90.139:80|20261129134829,0,,1,0,1,1,60.0,0,1,1,0.0,svchost,80,baseline,baseline
+DeepSeek Harness|123.125.246.121:443|20261129134918,0,0.6179,1,0,0,1,31.0,1,1,7,812.2,DeepSeek Harness,443,baseline,baseline
+LISFService|120.133.65.238:443|20261129134955,0,,1,0,1,1,60.0,0,1,1,58.3,LISFService,443,baseline,baseline
+MpDefenderCoreService|52.123.226.131:443|20261129135042,0,,1,0,1,1,26.2,0,1,1,137.5,MpDefenderCoreService,443,baseline,baseline
+DeepSeek Harness|116.196.150.245:443|20261129135118,0,,1,0,0,1,60.0,1,1,1,30.2,DeepSeek Harness,443,baseline,baseline
+DeepSeek Harness|60.28.220.199:443|20261129135217,0,,1,0,0,1,77.9,1,1,2,92.4,DeepSeek Harness,443,baseline,baseline
+NVIDIA Overlay|172.217.119.4:443|20261129135225,0,0.5114,1,0,0,1,42.3,1,1,18,1532.0,NVIDIA Overlay,443,baseline,baseline
+NVIDIA Overlay|172.217.116.4:443|20261129135247,0,0.5446,1,0,0,1,44.5,1,1,16,1293.8,NVIDIA Overlay,443,baseline,baseline
+LenovoPcManagerService|120.133.65.238:443|20261129135336,0,,1,0,1,1,60.0,0,1,1,57.9,LenovoPcManagerService,443,baseline,baseline
+gamingservices|23.36.15.146:443|20261129135428,0,,1,0,1,1,60.0,0,1,1,0.0,gamingservices,443,baseline,baseline
+BugReport|82.156.139.90:443|20261129135438,0,,1,0,0,1,26.1,0,0,1,137.8,BugReport,443,baseline,baseline
+svchost|23.37.197.128:80|20261129135438,0,,1,0,1,1,52.2,0,1,2,137.8,svchost,80,baseline,baseline
+svchost|95.100.153.171:80|20261129135438,0,,1,0,1,1,26.1,0,1,1,137.8,svchost,80,baseline,baseline
+svchost|95.100.153.145:80|20261129135438,0,,1,0,1,1,26.1,0,1,1,137.8,svchost,80,baseline,baseline
+svchost|*:*|20261129135441,0,0.2959,0,0,1,1,27.2,0,1,8,1060.7,svchost,*,baseline,baseline
+svchost|114.250.66.34:80|20261129135441,0,,1,0,1,1,120.0,0,1,2,38.4,svchost,80,baseline,baseline
+LISFService|120.133.65.238:443|20261129135458,0,,1,0,1,1,60.0,0,1,1,56.1,LISFService,443,baseline,baseline
+DeepSeek Harness|119.188.175.46:443|20261129135517,0,,1,0,0,1,60.0,1,1,1,32.4,DeepSeek Harness,443,baseline,baseline
+MpDefenderCoreService|52.123.226.131:443|20261129135543,0,,1,0,1,1,26.6,0,1,1,135.4,MpDefenderCoreService,443,baseline,baseline
+svchost|114.250.69.34:80|20261129135600,0,,1,0,1,1,32.8,0,1,1,109.8,svchost,80,baseline,baseline
+NVIDIA Overlay|172.217.117.4:443|20261129135611,0,0.9443,1,0,0,1,155.8,1,1,4,92.4,NVIDIA Overlay,443,baseline,baseline
+DeepSeek Harness|116.205.40.113:443|20261129135803,0,,1,0,0,1,60.0,1,1,1,32.1,DeepSeek Harness,443,baseline,baseline
+NVIDIA Overlay|172.217.113.4:443|20261129135911,0,0.4398,1,0,0,1,51.5,1,1,10,699.5,NVIDIA Overlay,443,baseline,baseline
+DeepSeek Harness|60.28.220.199:443|20261129135918,0,0.3189,1,0,0,1,28.9,1,1,7,872.1,DeepSeek Harness,443,baseline,baseline
+NVIDIA Overlay|172.217.118.4:443|20261129135931,0,0.1314,1,0,0,1,44.4,1,1,18,1458.8,NVIDIA Overlay,443,baseline,baseline
+taskhostw|4.190.239.248:443|20261129135948,0,,1,0,0,1,26.3,0,1,1,136.9,taskhostw,443,baseline,baseline
+taskhostw|4.145.11.36:443|20261129135948,0,,1,0,0,1,26.3,0,1,1,136.9,taskhostw,443,baseline,baseline
+LISFService|120.133.65.238:443|20261129135959,0,,1,0,1,1,60.0,0,1,1,59.0,LISFService,443,baseline,baseline
+DeepSeek Harness|119.188.175.46:443|20261129140118,0,,1,0,0,1,60.0,1,1,1,32.4,DeepSeek Harness,443,baseline,baseline
+wpscloudsvr|120.46.194.165:80|20261129140257,0,,1,0,0,1,60.0,1,0,1,58.1,wpscloudsvr,80,baseline,baseline
+NVIDIA Overlay|172.217.117.4:443|20261129140259,0,1.2954,1,0,0,1,155.3,1,1,4,92.7,NVIDIA Overlay,443,baseline,baseline
+wpscloudsvr|116.181.3.234:80|20261129140307,0,,1,0,0,1,60.0,1,0,1,12.8,wpscloudsvr,80,baseline,baseline
+MpDefenderCoreService|74.151.238.135:443|20261129140331,0,,1,0,1,1,26.4,0,1,1,136.4,MpDefenderCoreService,443,baseline,baseline
+LenovoPcManagerService|120.133.65.238:443|20261129140333,0,,1,0,1,1,60.0,0,1,1,58.4,LenovoPcManagerService,443,baseline,baseline
+LenovoAppupdate|120.133.65.238:443|20261129140335,0,,1,0,0,1,60.0,0,1,1,0.0,LenovoAppupdate,443,baseline,baseline
+DeepSeek Harness|116.196.150.245:443|20261129140418,0,,1,0,0,1,78.9,1,1,2,91.2,DeepSeek Harness,443,baseline,baseline
+gamingservices|23.7.245.137:443|20261129140427,0,,1,0,1,1,60.0,0,1,1,0.0,gamingservices,443,baseline,baseline
+LISFService|120.133.65.238:443|20261129140502,0,,1,0,1,1,60.0,0,1,1,58.8,LISFService,443,baseline,baseline
+LAVService|120.133.65.238:443|20261129140600,0,,1,0,1,1,60.0,0,1,1,57.9,LAVService,443,baseline,baseline
+NVIDIA Overlay|172.217.112.4:443|20261129140639,0,0.5528,1,0,0,1,39.6,1,1,58,5274.8,NVIDIA Overlay,443,baseline,baseline
+taskhostw|40.84.85.40:443|20261129140641,0,,1,0,0,1,60.0,0,1,1,29.8,taskhostw,443,baseline,baseline
+DeepSeek Harness|119.188.175.46:443|20261129140718,0,,1,0,0,1,60.0,1,1,1,32.7,DeepSeek Harness,443,baseline,baseline
+svchost|120.133.65.238:443|20261129140814,0,,1,0,1,1,60.0,0,1,1,58.1,svchost,443,baseline,baseline
+DeepSeek Harness|123.125.246.121:443|20261129140818,0,0.3013,1,0,0,1,30.9,1,1,8,931.4,DeepSeek Harness,443,baseline,baseline
+LenovoPcManagerService|120.133.65.238:443|20261129140844,0,,1,0,1,1,60.0,0,1,1,57.8,LenovoPcManagerService,443,baseline,baseline
+DeepSeek Harness|116.205.40.114:443|20261129140859,0,,1,0,0,1,60.0,1,1,1,34.5,DeepSeek Harness,443,baseline,baseline
+NVIDIA Overlay|172.217.117.4:443|20261129140923,0,0.5049,1,0,0,1,61.0,1,1,8,472.3,NVIDIA Overlay,443,baseline,baseline
+gamingservices|23.53.1.88:443|20261129140927,0,,1,0,1,1,60.0,0,1,1,2.1,gamingservices,443,baseline,baseline
+LISFService|120.133.65.238:443|20261129141006,0,,1,0,1,1,60.0,0,1,1,57.8,LISFService,443,baseline,baseline
+svchost|4.150.223.98:443|20261129141038,0,,1,0,1,1,60.0,0,1,1,0.0,svchost,443,baseline,baseline
+LenovoPcManagerService|60.9.3.147:443|20261129141101,0,,1,0,1,1,26.0,0,1,1,138.2,LenovoPcManagerService,443,baseline,baseline
+svchost|*:*|20261129141228,0,1.084,0,0,1,1,68.6,0,1,10,524.5,svchost,*,baseline,baseline
+MicrosoftStartFeedProvider|116.196.150.241:443|20261129141416,0,,1,0,0,1,26.2,1,1,1,137.4,MicrosoftStartFeedProvider,443,baseline,baseline
+gamingservices|23.36.15.146:443|20261129141427,0,,1,0,1,1,60.0,0,1,1,0.0,gamingservices,443,baseline,baseline
+MicrosoftStartFeedProvider|40.79.141.157:443|20261129141427,0,,1,0,0,1,28.5,1,1,1,126.5,MicrosoftStartFeedProvider,443,baseline,baseline
+biz_helper|123.125.0.146:443|20261129141438,0,,1,0,0,1,60.0,1,0,1,0.0,biz_helper,443,baseline,baseline
+Steam++.Accelerator|223.6.6.6:443|20261129141449,0,,1,0,0,1,58.4,0,1,1,61.6,Steam++.Accelerator,443,baseline,baseline
+Steam++.Accelerator|84.53.132.57:443|20261129141449,0,,1,0,0,1,49.8,0,1,1,72.3,Steam++.Accelerator,443,baseline,baseline
+DeepSeek Harness|119.188.175.46:443|20261129141455,0,0.4711,1,0,0,1,22.6,1,1,14,2233.4,DeepSeek Harness,443,baseline,baseline
+nvngx_update|23.36.15.158:443|20261129141455,0,,1,1,0,1,60.0,1,1,1,0.0,nvngx_update,443,baseline,baseline
+nvngx_update|23.36.15.147:443|20261129141506,0,0.0613,1,1,0,1,720.0,1,1,12,24.5,nvngx_update,443,baseline,baseline
+LISFService|120.133.65.238:443|20261129141509,0,,1,0,1,1,20.1,0,1,2,358.4,LISFService,443,baseline,baseline
+PBZ|172.67.68.125:443|20261129141514,0,,1,0,0,1,0.7,1,1,1,4915.3,PBZ,443,baseline,baseline
+nvngx_update|222.143.140.95:443|20261129141529,0,,1,1,0,1,120.0,1,1,2,32.2,nvngx_update,443,baseline,baseline
+EMDriverAssist|120.133.65.238:443|20261129141618,0,,1,0,0,1,56.4,0,0,1,63.8,EMDriverAssist,443,baseline,baseline
+NVIDIA Overlay|172.217.113.4:443|20261129141627,0,,1,0,0,1,130.8,1,1,4,110.1,NVIDIA Overlay,443,baseline,baseline
+wpscloudsvr|101.126.24.53:443|20261129141744,0,,1,0,0,1,0.8,1,0,1,4764.9,wpscloudsvr,443,baseline,baseline
+NVIDIA Overlay|172.217.116.4:443|20261129141901,0,,1,0,0,1,120.0,1,1,2,19.9,NVIDIA Overlay,443,baseline,baseline
+svchost|2.16.153.57:80|20261129141901,0,,1,0,1,1,60.0,0,1,1,2.1,svchost,80,baseline,baseline
+gamingservices|2.16.153.10:443|20261129141927,0,,1,0,1,1,60.0,0,1,1,0.0,gamingservices,443,baseline,baseline
+DeepSeek Harness|116.205.40.113:443|20261129142032,0,,1,0,0,1,60.0,1,1,1,30.8,DeepSeek Harness,443,baseline,baseline
+StartMenuExperienceHost|52.110.15.96:443|20261129142112,0,,1,0,0,1,21.6,1,1,1,166.8,StartMenuExperienceHost,443,baseline,baseline
+svchost|*:*|20261129142117,0,1.02,0,0,1,1,48.8,0,1,26,1918.6,svchost,*,baseline,baseline
+msedgewebview2|202.89.233.101:443|20261129142117,0,,1,0,0,1,30.6,1,1,1,117.6,msedgewebview2,443,baseline,baseline
+DeepSeek Harness|116.196.150.245:443|20261129142217,0,,1,0,0,1,60.0,1,1,1,32.0,DeepSeek Harness,443,baseline,baseline
+NVIDIA Overlay|172.217.113.4:443|20261129142352,0,0.3533,1,0,0,1,38.3,1,1,46,4327.4,NVIDIA Overlay,443,baseline,baseline
+NVIDIA Overlay|172.217.117.4:443|20261129142413,0,,1,0,0,1,120.0,1,1,2,21.0,NVIDIA Overlay,443,baseline,baseline
+wpscloudsvr|180.184.77.41:443|20261129142425,0,,1,0,0,1,1.0,1,0,1,3769.5,wpscloudsvr,443,baseline,baseline
+gamingservices|2.16.168.57:443|20261129142427,0,,1,0,1,1,60.0,0,1,1,0.0,gamingservices,443,baseline,baseline
+NVIDIA Overlay|172.217.119.4:443|20261129142457,0,0.2873,1,0,0,1,60.3,1,1,8,477.8,NVIDIA Overlay,443,baseline,baseline
+LISFService|120.133.65.238:443|20261129142510,0,,1,0,1,1,60.0,0,1,1,57.8,LISFService,443,baseline,baseline
+NVIDIA Overlay|172.217.116.4:443|20261129142538,0,,1,0,0,1,120.0,1,1,2,18.1,NVIDIA Overlay,443,baseline,baseline
+gamingservices|20.201.214.0:443|20261129142615,0,,1,0,1,1,29.4,0,1,1,122.6,gamingservices,443,baseline,baseline
+updater|223.109.146.129:443|20261129142643,0,,1,0,0,1,60.0,1,1,1,28.0,updater,443,baseline,baseline
+updater|110.253.190.132:443|20261129142654,0,,1,0,0,1,60.0,1,1,1,9.4,updater,443,baseline,baseline
+svchost|20.184.175.11:443|20261129142832,0,,1,0,1,1,60.0,0,1,1,29.6,svchost,443,baseline,baseline
+svchost|52.168.117.173:443|20261129142832,0,,1,0,1,1,60.0,0,1,1,0.0,svchost,443,baseline,baseline
+DeepSeek Harness|123.125.246.121:443|20261129142917,0,0.6052,1,0,0,1,36.8,1,1,12,1172.9,DeepSeek Harness,443,baseline,baseline
+NVIDIA Overlay|172.217.118.4:443|20261129142947,0,0.3737,1,0,0,1,55.8,1,1,6,387.3,NVIDIA Overlay,443,baseline,baseline
+LISFService|120.133.65.238:443|20261129143013,0,,1,0,1,1,60.0,0,1,1,57.7,LISFService,443,baseline,baseline
+NVIDIA Overlay|172.217.116.4:443|20261129143050,0,0.644,1,0,0,1,42.6,1,1,20,1688.8,NVIDIA Overlay,443,baseline,baseline
+DeepSeek Harness|116.205.40.114:443|20261129143050,0,,1,0,0,1,60.0,1,1,1,30.1,DeepSeek Harness,443,baseline,baseline
+NVIDIA Overlay|172.217.114.4:443|20261129143111,0,0.5714,1,0,0,1,40.2,1,1,42,3761.3,NVIDIA Overlay,443,baseline,baseline
+NVIDIA Overlay|172.217.117.4:443|20261129143132,0,0.4455,1,0,0,1,39.5,1,1,42,3825.9,NVIDIA Overlay,443,baseline,baseline
+EMDriverAssist|121.29.55.145:443|20261129143143,0,,1,0,0,1,33.6,0,0,1,107.3,EMDriverAssist,443,baseline,baseline
+wpscloudsvr|180.184.77.41:80|20261129143257,0,,1,0,0,1,49.1,1,0,1,73.3,wpscloudsvr,80,baseline,baseline
+MSPCManagerService|159.27.247.0:443|20261129143322,0,,1,0,1,1,35.3,0,1,1,101.9,MSPCManagerService,443,baseline,baseline
+MpDefenderCoreService|74.144.159.198:443|20261129143331,0,,1,0,1,1,25.9,0,1,1,138.8,MpDefenderCoreService,443,baseline,baseline
+LenovoPcManagerService|120.133.65.238:443|20261129143333,0,,1,0,1,1,60.0,0,1,1,58.2,LenovoPcManagerService,443,baseline,baseline
+steam|146.75.123.52:80|20261129143506,0,,1,0,0,1,120.0,1,1,2,57.6,steam,80,baseline,baseline
+steamwebhelper|146.75.123.52:443|20261129143506,0,,1,0,0,1,5.9,1,1,1,607.1,steamwebhelper,443,baseline,baseline
+LISFService|120.133.65.238:443|20261129143515,0,,1,0,1,1,60.0,0,1,1,57.7,LISFService,443,baseline,baseline
+Steam++|121.37.189.211:443|20261129143531,0,,1,0,0,1,60.0,0,1,1,34.7,Steam++,443,baseline,baseline
+MicrosoftStartFeedProvider|116.196.150.241:443|20261129143554,0,,1,0,0,1,26.4,1,1,1,136.5,MicrosoftStartFeedProvider,443,baseline,baseline
+LAVService|120.133.65.238:443|20261129143601,0,,1,0,1,1,60.0,0,1,1,57.5,LAVService,443,baseline,baseline
+DeepSeek Harness|60.28.220.199:443|20261129143716,0,0.5919,1,0,0,1,30.8,1,1,9,1052.7,DeepSeek Harness,443,baseline,baseline
+wps|116.179.55.137:443|20261129143733,0,,1,0,0,1,56.9,1,1,1,63.3,wps,443,baseline,baseline
+NVIDIA Overlay|172.217.119.4:443|20261129143742,0,0.5671,1,0,0,1,41.8,1,1,28,2411.8,NVIDIA Overlay,443,baseline,baseline
+steam|116.196.150.245:443|20261129143756,0,,1,0,0,1,60.0,1,1,1,58.6,steam,443,baseline,baseline
+PBZ|*:*|20261129143756,0,0.4626,0,0,0,1,48.6,1,1,48,3552.6,PBZ,*,baseline,baseline
+svchost|120.133.65.238:443|20261129143813,0,,1,0,1,1,60.0,0,1,1,58.1,svchost,443,baseline,baseline
+svchost|60.9.3.146:443|20261129143813,0,,1,0,1,1,60.0,0,1,1,28.3,svchost,443,baseline,baseline
+svchost|172.66.2.5:80|20261129143841,0,,1,0,1,1,41.0,0,1,1,87.9,svchost,80,baseline,baseline
+LenovoPcManagerService|120.133.65.238:443|20261129143848,0,,1,0,1,1,60.0,0,1,1,55.8,LenovoPcManagerService,443,baseline,baseline
+gamingservices|88.221.83.144:443|20261129143927,0,,1,0,1,1,60.0,0,1,1,0.0,gamingservices,443,baseline,baseline
+LISFService|120.133.65.238:443|20261129144016,0,,1,0,1,1,60.0,0,1,1,58.0,LISFService,443,baseline,baseline
+svchost|51.132.193.111:443|20261129144039,0,,1,0,1,1,60.0,0,1,1,0.0,svchost,443,baseline,baseline
+LenovoPcManagerService|60.9.3.168:443|20261129144102,0,,1,0,1,1,26.2,0,1,1,137.4,LenovoPcManagerService,443,baseline,baseline
+NVIDIA Overlay|172.217.118.4:443|20261129144114,0,0.2798,1,0,0,1,62.2,1,1,8,463.3,NVIDIA Overlay,443,baseline,baseline
+svchost|4.150.223.97:443|20261129144153,0,,1,0,1,1,60.0,0,1,1,30.4,svchost,443,baseline,baseline
+DeepSeek Harness|116.205.40.114:443|20261129144240,0,,1,0,0,1,60.0,1,1,1,32.6,DeepSeek Harness,443,baseline,baseline
+gamingservices|23.36.15.146:443|20261129144427,0,,1,0,1,1,60.0,0,1,1,0.0,gamingservices,443,baseline,baseline
+NVIDIA Overlay|172.217.115.4:443|20261129144457,0,0.4991,1,0,0,1,41.4,1,1,36,3132.0,NVIDIA Overlay,443,baseline,baseline
+LISFService|120.133.65.238:443|20261129144518,0,,1,0,1,1,60.0,0,1,1,56.4,LISFService,443,baseline,baseline
+DeepSeek Harness|116.196.150.245:443|20261129144518,0,0.2858,1,0,0,1,22.8,1,1,4,631.8,DeepSeek Harness,443,baseline,baseline
+EMDriverAssist|120.133.65.238:443|20261129144619,0,,1,0,0,1,54.5,0,0,1,66.0,EMDriverAssist,443,baseline,baseline
+NVIDIA Overlay|114.250.70.33:443|20261129144841,0,,1,0,0,1,13.5,1,1,1,267.4,NVIDIA Overlay,443,baseline,baseline
+svchost|23.11.38.161:80|20261129144843,0,,1,0,1,1,40.6,0,1,1,88.6,svchost,80,baseline,baseline
+svchost|115.56.90.139:80|20261129144843,0,,1,0,1,1,60.0,0,1,1,0.0,svchost,80,baseline,baseline
+gamingservices|88.221.83.144:443|20261129144927,0,,1,0,1,1,60.0,0,1,1,0.0,gamingservices,443,baseline,baseline
+LISFService|120.133.65.238:443|20261129145019,0,,1,0,1,1,60.0,0,1,1,58.0,LISFService,443,baseline,baseline
+DeepSeek Harness|116.205.40.113:443|20261129145315,0,,1,0,0,1,60.0,1,1,1,32.9,DeepSeek Harness,443,baseline,baseline
+svchost|*:*|20261129145327,0,0.3064,0,0,1,1,63.6,0,1,10,566.3,svchost,*,baseline,baseline
+LenovoPcManagerService|120.133.65.238:443|20261129145337,0,,1,0,1,1,60.0,0,1,1,58.1,LenovoPcManagerService,443,baseline,baseline
+DeepSeek Harness|123.125.246.121:443|20261129145348,0,0.4914,1,0,0,1,28.2,1,1,8,1021.7,DeepSeek Harness,443,baseline,baseline
+NVIDIA Overlay|172.217.118.4:443|20261129145411,0,0.3539,1,0,0,1,45.4,1,1,20,1584.7,NVIDIA Overlay,443,baseline,baseline
+gamingservices|88.221.83.82:443|20261129145428,0,,1,0,1,1,60.0,0,1,1,0.0,gamingservices,443,baseline,baseline
+BugReport|82.156.139.90:443|20261129145444,0,,1,0,0,1,26.1,0,0,1,137.7,BugReport,443,baseline,baseline
+LISFService|120.133.65.238:443|20261129145519,0,,1,0,1,1,60.0,0,1,1,58.3,LISFService,443,baseline,baseline
+MpDefenderCoreService|52.123.254.211:443|20261129145542,0,,1,0,1,1,29.0,0,1,2,248.6,MpDefenderCoreService,443,baseline,baseline
+DeepSeek Harness|119.188.175.46:443|20261129145617,0,0.4776,1,0,0,1,39.9,1,1,13,1172.7,DeepSeek Harness,443,baseline,baseline
+gamingservices|2.18.27.150:443|20261129145927,0,,1,0,1,1,60.0,0,1,1,0.0,gamingservices,443,baseline,baseline
+wpscloudsvr|125.39.194.8:443|20261129145927,0,,1,0,0,1,3.2,1,0,2,2261.5,wpscloudsvr,443,baseline,baseline
+LISFService|120.133.65.238:443|20261129150021,0,,1,0,1,1,60.0,0,1,1,58.2,LISFService,443,baseline,baseline
+MpDefenderCoreService|52.123.254.211:443|20261129150157,0,,1,0,1,1,16.5,0,1,2,437.4,MpDefenderCoreService,443,baseline,baseline
+svchost|*:*|20261129150256,0,,0,0,1,1,12.5,0,1,6,1734.3,svchost,*,baseline,baseline
+wpscloudsvr|120.46.135.29:80|20261129150256,0,,1,0,0,1,60.0,1,0,1,58.9,wpscloudsvr,80,baseline,baseline
+wps|39.91.187.97:443|20261129150307,0,,1,0,0,1,60.0,1,1,1,30.9,wps,443,baseline,baseline
+wpscloudsvr|120.52.180.211:80|20261129150307,0,,1,0,0,1,60.0,1,0,1,11.8,wpscloudsvr,80,baseline,baseline
+wps|120.52.180.211:80|20261129150307,0,,1,0,0,1,60.0,1,1,1,30.9,wps,80,baseline,baseline
+wps|101.72.221.43:443|20261129150307,0,,1,0,0,1,60.0,1,1,1,2.6,wps,443,baseline,baseline
+wps|60.6.0.226:443|20261129150307,0,,1,0,0,1,120.0,1,1,2,2.6,wps,443,baseline,baseline
+MpDefenderCoreService|74.144.159.198:443|20261129150331,0,,1,0,1,1,29.1,0,1,1,123.5,MpDefenderCoreService,443,baseline,baseline
+LenovoPcManagerService|120.133.65.238:443|20261129150334,0,,1,0,1,1,60.0,0,1,1,56.0,LenovoPcManagerService,443,baseline,baseline
+NVIDIA Overlay|172.217.116.4:443|20261129150343,0,0.3128,1,0,0,1,40.5,1,1,22,1957.4,NVIDIA Overlay,443,baseline,baseline
+gamingservices|88.221.83.82:443|20261129150427,0,,1,0,1,1,60.0,0,1,1,0.0,gamingservices,443,baseline,baseline
+DeepSeek Harness|116.205.40.113:443|20261129150430,0,,1,0,0,1,60.0,1,1,1,30.3,DeepSeek Harness,443,baseline,baseline
+svchost|23.55.97.11:80|20261129150513,0,,1,0,1,1,40.3,0,1,1,89.3,svchost,80,baseline,baseline
+svchost|23.38.73.113:80|20261129150513,0,,1,0,1,1,40.3,0,1,1,89.3,svchost,80,baseline,baseline
+svchost|114.250.69.34:80|20261129150516,0,,1,0,1,1,41.3,0,1,1,87.1,svchost,80,baseline,baseline
+svchost|23.200.87.49:80|20261129150516,0,,1,0,1,1,41.3,0,1,1,87.1,svchost,80,baseline,baseline
+svchost|23.200.87.123:80|20261129150516,0,,1,0,1,1,41.3,0,1,1,87.1,svchost,80,baseline,baseline
+LISFService|120.133.65.238:443|20261129150525,0,,1,0,1,1,60.0,0,1,1,56.6,LISFService,443,baseline,baseline
+LAVService|120.133.65.238:443|20261129150600,0,,1,0,1,1,60.0,0,1,1,58.4,LAVService,443,baseline,baseline
+svchost|120.133.65.238:443|20261129150814,0,,1,0,1,1,60.0,0,1,1,57.9,svchost,443,baseline,baseline
+LenovoPcManagerService|120.133.65.238:443|20261129150849,0,,1,0,1,1,60.0,0,1,1,57.7,LenovoPcManagerService,443,baseline,baseline
+gamingservices|88.221.83.144:443|20261129150928,0,,1,0,1,1,60.0,0,1,1,0.0,gamingservices,443,baseline,baseline
+svchost|57.155.104.224:443|20261129151005,0,,1,0,1,1,60.0,0,1,1,0.0,svchost,443,baseline,baseline
+LISFService|120.133.65.238:443|20261129151027,0,,1,0,1,1,60.0,0,1,1,58.7,LISFService,443,baseline,baseline
+svchost|74.151.238.98:443|20261129151100,0,,1,0,1,1,60.0,0,1,1,0.0,svchost,443,baseline,baseline
+LAVService|60.9.3.154:443|20261129151102,0,,1,0,1,1,26.0,0,1,1,138.2,LAVService,443,baseline,baseline
+LenovoPcManagerService|60.9.3.147:443|20261129151104,0,,1,0,1,1,26.5,0,1,1,135.9,LenovoPcManagerService,443,baseline,baseline
+svchost|40.79.150.127:443|20261129151156,0,,1,0,1,1,60.0,0,1,1,0.0,svchost,443,baseline,baseline
+MpDefenderCoreService|52.123.254.211:443|20261129151158,0,,1,0,1,1,26.5,0,1,1,135.6,MpDefenderCoreService,443,baseline,baseline
+MicrosoftStartFeedProvider|119.188.175.47:443|20261129151248,0,,1,0,0,1,26.1,1,1,1,137.8,MicrosoftStartFeedProvider,443,baseline,baseline
+gamingservices|23.200.86.251:443|20261129151427,0,,1,0,1,1,60.0,0,1,1,0.0,gamingservices,443,baseline,baseline
+DeepSeek Harness|116.205.40.114:443|20261129151517,0,,1,0,0,1,60.0,1,1,1,32.6,DeepSeek Harness,443,baseline,baseline
+LISFService|120.133.65.238:443|20261129151529,0,,1,0,1,1,60.0,0,1,1,57.3,LISFService,443,baseline,baseline
+DeepSeek Harness|123.125.246.121:443|20261129151617,0,0.723,1,0,0,1,36.8,1,1,12,1173.2,DeepSeek Harness,443,baseline,baseline
+EMDriverAssist|120.133.65.238:443|20261129151617,0,,1,0,0,1,52.7,0,0,1,68.3,EMDriverAssist,443,baseline,baseline
+DeepSeek Harness|60.28.220.199:443|20261129151817,0,0.4659,1,0,0,1,28.1,1,1,4,511.9,DeepSeek Harness,443,baseline,baseline
+DeepSeek Harness|116.196.150.245:443|20261129152018,0,,1,0,0,1,77.8,1,1,2,92.6,DeepSeek Harness,443,baseline,baseline
+LISFService|120.133.65.238:443|20261129152029,0,,1,0,1,1,60.0,0,1,1,57.6,LISFService,443,baseline,baseline
+NVIDIA Overlay|172.217.119.4:443|20261129152244,0,0.3595,1,0,0,1,52.3,1,1,10,688.6,NVIDIA Overlay,443,baseline,baseline
+gamingservices|2.20.245.188:443|20261129152428,0,,1,0,1,1,60.0,0,1,1,0.0,gamingservices,443,baseline,baseline
+svchost|172.215.188.232:443|20261129152507,0,,1,0,1,1,60.0,0,1,1,0.0,svchost,443,baseline,baseline
+LISFService|120.133.65.238:443|20261129152532,0,,1,0,1,1,60.0,0,1,1,55.8,LISFService,443,baseline,baseline
+NVIDIA Overlay|172.217.118.4:443|20261129152532,0,0.4749,1,0,0,1,47.5,1,1,8,606.7,NVIDIA Overlay,443,baseline,baseline
+NVIDIA Overlay|114.250.69.33:443|20261129152649,0,,1,0,0,1,120.0,1,1,2,2.2,NVIDIA Overlay,443,baseline,baseline
+svchost|*:*|20261129152658,0,0.651,0,0,1,1,35.4,0,1,6,610.8,svchost,*,baseline,baseline
+wpscloudsvr|180.184.77.41:443|20261129152658,0,,1,0,0,1,5.9,1,0,1,610.8,wpscloudsvr,443,baseline,baseline
+DeepSeek Harness|116.205.40.113:443|20261129152714,0,,1,0,0,1,60.0,1,1,1,33.0,DeepSeek Harness,443,baseline,baseline
+updater|110.253.190.132:443|20261129152719,0,,1,0,0,1,60.0,1,1,1,6.8,updater,443,baseline,baseline
+steam|146.75.123.52:80|20261129152826,0,,1,0,0,1,120.0,1,1,2,59.9,steam,80,baseline,baseline
+steamwebhelper|146.75.123.52:443|20261129152826,0,,1,0,0,1,6.9,1,1,1,523.3,steamwebhelper,443,baseline,baseline
+gamingservices|2.20.245.188:443|20261129152928,0,,1,0,1,1,60.0,0,1,1,0.0,gamingservices,443,baseline,baseline
+DeepSeek Harness|119.188.175.46:443|20261129153017,0,,1,0,0,1,77.2,1,1,2,93.3,DeepSeek Harness,443,baseline,baseline
+LISFService|120.133.65.238:443|20261129153032,0,,1,0,1,1,60.0,0,1,1,59.0,LISFService,443,baseline,baseline
+EMDriverAssist|121.29.55.145:443|20261129153143,0,,1,0,0,1,33.2,0,0,1,108.5,EMDriverAssist,443,baseline,baseline
+DeepSeek Harness|60.28.220.199:443|20261129153217,0,,1,0,0,1,24.7,1,1,2,291.5,DeepSeek Harness,443,baseline,baseline
+wpscloudsvr|120.46.135.29:80|20261129153257,0,,1,0,0,1,60.0,1,0,1,57.5,wpscloudsvr,80,baseline,baseline
+MSPCManagerService|159.27.247.0:443|20261129153322,0,,1,0,1,1,35.3,0,1,1,102.0,MSPCManagerService,443,baseline,baseline
+MpDefenderCoreService|20.42.65.95:443|20261129153331,0,,1,0,1,1,26.3,0,1,1,136.8,MpDefenderCoreService,443,baseline,baseline
+LenovoPcManagerService|120.133.65.238:443|20261129153334,0,,1,0,1,1,60.0,0,1,1,58.0,LenovoPcManagerService,443,baseline,baseline
+gamingservices|2.16.153.10:443|20261129153427,0,,1,0,1,1,60.0,0,1,1,0.0,gamingservices,443,baseline,baseline
+LISFService|120.133.65.238:443|20261129153534,0,,1,0,1,1,59.7,0,1,1,60.3,LISFService,443,baseline,baseline
+LAVService|120.133.65.238:443|20261129153602,0,,1,0,1,1,60.0,0,1,1,57.5,LAVService,443,baseline,baseline
+DeepSeek Harness|119.188.175.46:443|20261129153618,0,,1,0,0,1,60.0,1,1,1,32.3,DeepSeek Harness,443,baseline,baseline
+python|192.168.72.129:443|20261129111617,1,0.0084,1,0,0,1,68.1,0,0,6,317.4,python,443,S1-r02,S1-r02
+python|192.168.72.129:443|20261129153902,1,0.013,1,0,0,1,67.4,1,1,5,267.2,python,443,S1-x1,S1-x1
+python|192.168.72.129:443|20261129154444,1,0.008,1,0,0,1,67.2,1,1,5,267.8,python,443,S1-x2,S1-x2
+python|192.168.72.129:443|20261129112139,1,0.1062,1,0,0,1,32.9,0,0,6,657.0,python,443,S2-r02,S2-r02
+python|192.168.72.129:443|20261129155210,1,0.3501,1,0,0,1,47.7,1,1,5,377.3,python,443,S2-x1,S2-x1
+python|192.168.72.129:443|20261129160125,1,0.1946,1,0,0,1,35.8,1,1,4,402.4,python,443,S2-x2,S2-x2
+svchost|192.168.72.129:443|20261129133206,1,0.0256,1,0,0,0,66.0,1,1,5,272.6,svchost,443,S3-r06,S3-r06
+svchost|192.168.72.129:443|20261129161203,1,0.0152,1,0,0,0,66.9,1,1,5,269.2,svchost,443,S3-x1,S3-x1
+svchost|192.168.72.129:443|20261129161747,1,0.0166,1,0,0,0,66.6,1,1,5,270.2,svchost,443,S3-x2,S3-x2
+python|192.168.72.129:4444|20261129113804,1,0.007,0,0,0,1,68.1,0,0,6,317.3,python,4444,S4-r02,S4-r02
+python|192.168.72.129:4444|20261129162334,1,0.0176,0,0,0,1,67.2,1,1,5,267.8,python,4444,S4-x1,S4-x1
+python|192.168.72.129:4444|20261129162917,1,0.0115,0,0,0,1,67.3,1,1,5,267.6,python,4444,S4-x2,S4-x2
+svchost|192.168.72.129:8080|20261201144430,1,,0,0,1,1,120.0,0,1,2,21.3,svchost,8080,lolbins-bitsadmin-k1,lolbins-bitsadmin-k1
+svchost|192.168.72.129:8080|20261201144858,1,,0,0,1,1,120.0,0,1,2,21.7,svchost,8080,lolbins-bitsadmin-k2,lolbins-bitsadmin-k2
+svchost|192.168.72.129:8080|20261201145330,1,,0,0,1,1,120.0,0,1,2,22.3,svchost,8080,lolbins-bitsadmin-k3,lolbins-bitsadmin-k3
+powershell|192.168.72.129:8080|20261201144600,1,,0,1,0,1,60.0,1,1,1,8.7,powershell,8080,lolbins-powershell-k1,lolbins-powershell-k1
+powershell|192.168.72.129:8080|20261201145031,1,,0,1,0,1,60.0,1,1,1,8.9,powershell,8080,lolbins-powershell-k2,lolbins-powershell-k2
+powershell|192.168.72.129:8080|20261201145502,1,,0,1,0,1,60.0,1,1,1,9.6,powershell,8080,lolbins-powershell-k3,lolbins-powershell-k3
+curl|192.168.72.129:8080|20261201144728,1,,0,1,0,1,60.0,1,1,1,10.9,curl,8080,lolbins-curl-k1,lolbins-curl-k1
+curl|192.168.72.129:8080|20261201145159,1,,0,1,0,1,60.0,1,1,1,10.9,curl,8080,lolbins-curl-k2,lolbins-curl-k2
+curl|192.168.72.129:8080|20261201145630,1,,0,1,0,1,60.0,1,1,1,10.6,curl,8080,lolbins-curl-k3,lolbins-curl-k3

@@ -1,0 +1,22 @@
+=== 逻辑回归（从零实现） ===
+样本数: 276，其中异常 21
+按样本留一：S1, S2, S3, S4, lolbins-bitsadmin, lolbins-curl, lolbins-powershell
+
+留出 S1       训练=196 测试=80 | TP=3 FP=7 FN=0 TPR=1.000 FPR=0.0909 P=0.300 F1=0.462
+留出 S2       训练=196 测试=80 | TP=0 FP=3 FN=3 TPR=0.000 FPR=0.0390 P=0.000 F1=0.000
+留出 S3       训练=196 测试=80 | TP=3 FP=7 FN=0 TPR=1.000 FPR=0.0909 P=0.300 F1=0.462
+留出 S4       训练=196 测试=80 | TP=3 FP=7 FN=0 TPR=1.000 FPR=0.0909 P=0.300 F1=0.462
+留出 lolbins-bitsadmin 训练=196 测试=80 | TP=0 FP=3 FN=3 TPR=0.000 FPR=0.0390 P=0.000 F1=0.000
+留出 lolbins-curl 训练=196 测试=80 | TP=3 FP=5 FN=0 TPR=1.000 FPR=0.0649 P=0.375 F1=0.545
+留出 lolbins-powershell 训练=196 测试=80 | TP=3 FP=5 FN=0 TPR=1.000 FPR=0.0649 P=0.375 F1=0.545
+
+平均: TPR=0.714 FPR=0.0686 P=0.236 F1=0.354
+
+=== 全量训练后的权重（标准化空间） ===
+  interval_cv          -2.0637
+  dst_whitelisted      -1.0691
+  path_in_system32     +0.4002
+  parent_is_services   -0.1498
+  name_matches_path    -0.3316
+  conns_per_hour       +0.0318
+  bias                 -2.4219
